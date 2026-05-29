@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">NoeulAI finance dashboard</title>
+  <desc id="desc">A stylized AI finance automation dashboard with accounting metrics and workflow cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10253f"/>
+      <stop offset=".58" stop-color="#193d5c"/>
+      <stop offset="1" stop-color="#f47f61"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".98"/>
+      <stop offset="1" stop-color="#edf7f6" stop-opacity=".94"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#06182b" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <circle cx="128" cy="118" r="138" fill="#f9b36f" opacity=".2"/>
+  <circle cx="1068" cy="650" r="188" fill="#19b9aa" opacity=".18"/>
+  <g opacity=".18" stroke="#fff">
+    <path d="M80 560h1040M80 460h1040M80 360h1040M80 260h1040M220 120v540M420 120v540M620 120v540M820 120v540M1020 120v540"/>
+  </g>
+  <rect x="118" y="96" width="964" height="566" rx="24" fill="url(#panel)" filter="url(#shadow)"/>
+  <rect x="118" y="96" width="964" height="78" rx="24" fill="#10253f"/>
+  <circle cx="164" cy="136" r="9" fill="#f47f61"/>
+  <circle cx="194" cy="136" r="9" fill="#ffcf7a"/>
+  <circle cx="224" cy="136" r="9" fill="#19b9aa"/>
+  <text x="270" y="145" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="700">NoeulAI Finance Cockpit</text>
+  <rect x="160" y="214" width="250" height="138" rx="18" fill="#f4f7fb"/>
+  <rect x="454" y="214" width="250" height="138" rx="18" fill="#f4f7fb"/>
+  <rect x="748" y="214" width="250" height="138" rx="18" fill="#f4f7fb"/>
+  <text x="184" y="258" fill="#5f6f82" font-family="Arial, sans-serif" font-size="20">자동 분류율</text>
+  <text x="184" y="314" fill="#10253f" font-family="Arial, sans-serif" font-size="46" font-weight="800">94%</text>
+  <text x="478" y="258" fill="#5f6f82" font-family="Arial, sans-serif" font-size="20">이번 달 절감</text>
+  <text x="478" y="314" fill="#10253f" font-family="Arial, sans-serif" font-size="46" font-weight="800">126h</text>
+  <text x="772" y="258" fill="#5f6f82" font-family="Arial, sans-serif" font-size="20">신고 준비</text>
+  <text x="772" y="314" fill="#10253f" font-family="Arial, sans-serif" font-size="46" font-weight="800">Ready</text>
+  <path d="M170 526c54-48 104-26 158-76 66-62 116 0 176-48 50-40 88-68 146-28 64 44 100-30 166-12 60 16 80 76 160 42" fill="none" stroke="#19b9aa" stroke-width="12" stroke-linecap="round"/>
+  <path d="M170 570h800" stroke="#dbe4ee" stroke-width="2"/>
+  <g fill="#f47f61" opacity=".9">
+    <rect x="192" y="476" width="34" height="94" rx="8"/>
+    <rect x="282" y="430" width="34" height="140" rx="8"/>
+    <rect x="372" y="500" width="34" height="70" rx="8"/>
+    <rect x="462" y="454" width="34" height="116" rx="8"/>
+    <rect x="552" y="402" width="34" height="168" rx="8"/>
+    <rect x="642" y="438" width="34" height="132" rx="8"/>
+  </g>
+  <g>
+    <rect x="780" y="408" width="230" height="42" rx="12" fill="#e7f7f5"/>
+    <rect x="780" y="468" width="230" height="42" rx="12" fill="#eef2ff"/>
+    <rect x="780" y="528" width="230" height="42" rx="12" fill="#fff0ec"/>
+    <circle cx="812" cy="429" r="11" fill="#19b9aa"/>
+    <circle cx="812" cy="489" r="11" fill="#516dff"/>
+    <circle cx="812" cy="549" r="11" fill="#f47f61"/>
+    <text x="838" y="436" fill="#10253f" font-family="Arial, sans-serif" font-size="18" font-weight="700">증빙 자동 매칭</text>
+    <text x="838" y="496" fill="#10253f" font-family="Arial, sans-serif" font-size="18" font-weight="700">세무 리스크 탐지</text>
+    <text x="838" y="556" fill="#10253f" font-family="Arial, sans-serif" font-size="18" font-weight="700">신고 파일 생성</text>
+  </g>
+</svg>
